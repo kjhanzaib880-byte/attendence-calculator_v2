@@ -1,0 +1,5 @@
+{
+  "name": "Attendance & Payroll Portal",
+  "description": "A professional attendance management system for processing complex night-shift thumb machine data, calculating hours, late arrivals, and salaries with manual override capabilities.",
+  "requestFramePermissions": []
+}
